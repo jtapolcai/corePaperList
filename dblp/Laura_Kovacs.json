@@ -1001,6 +1001,26 @@
       },
       {
         "inproceedings": {
+          "@key": "conf/fmcad/FerdowsiK26",
+          "title": "Certificate-Aware Property-Directed Reachability",
+          "booktitle": "FMCAD",
+          "year": "2026",
+          "pages": "414-425",
+          "ee": "https://doi.org/10.34727/2026/ISBN.978-3-85448-093-8_46",
+          "author": [
+            {
+              "#text": "Arman Ferdowsi",
+              "@pid": "219/6529"
+            },
+            {
+              "#text": "Laura Kovács",
+              "@pid": "k/LauraKovacs"
+            }
+          ]
+        }
+      },
+      {
+        "inproceedings": {
           "@key": "conf/fmcad/GeorgiouGBRKR22",
           "title": "The Rapid Software Verification Framework",
           "booktitle": "FMCAD",
@@ -1061,6 +1081,34 @@
       },
       {
         "inproceedings": {
+          "@key": "conf/fmcad/GoharshadyHKM26",
+          "title": "Randomized Satisfiability Checking for Non-Linear Arithmetic over Finite Fields",
+          "booktitle": "FMCAD",
+          "year": "2026",
+          "pages": "84-93",
+          "ee": "https://doi.org/10.34727/2026/ISBN.978-3-85448-093-8_14",
+          "author": [
+            {
+              "#text": "Amir Kafshdar Goharshady",
+              "@pid": "169/9728"
+            },
+            {
+              "#text": "Thomas Hader",
+              "@pid": "327/1815"
+            },
+            {
+              "#text": "Laura Kovács",
+              "@pid": "k/LauraKovacs"
+            },
+            {
+              "#text": "Harshit J. Motwani",
+              "@pid": "329/4194"
+            }
+          ]
+        }
+      },
+      {
+        "inproceedings": {
           "@key": "conf/fmcad/HajduHKV21",
           "title": "Induction with Recursive Definitions in Superposition",
           "booktitle": "FMCAD",
@@ -1085,6 +1133,20 @@
               "@pid": "v/AndreiVoronkov"
             }
           ]
+        }
+      },
+      {
+        "inproceedings": {
+          "@key": "conf/fmcad/Kovacs26",
+          "title": "The Vampire Diary",
+          "booktitle": "FMCAD",
+          "year": "2026",
+          "pages": "4",
+          "ee": "https://doi.org/10.34727/2026/ISBN.978-3-85448-093-8_4",
+          "author": {
+            "#text": "Laura Kovács",
+            "@pid": "k/LauraKovacs"
+          }
         }
       },
       {
@@ -1970,6 +2032,26 @@
       },
       {
         "inproceedings": {
+          "@key": "conf/lpar/KovacsP26",
+          "title": "Thousands of Problems to Lean",
+          "booktitle": "LPAR",
+          "year": "2026",
+          "pages": "238-249",
+          "ee": "https://doi.org/10.29007/9KG5",
+          "author": [
+            {
+              "#text": "Laura Kovács",
+              "@pid": "k/LauraKovacs"
+            },
+            {
+              "#text": "Axel Polaczek",
+              "@pid": "433/1717"
+            }
+          ]
+        }
+      },
+      {
+        "inproceedings": {
           "@key": "conf/lpar/KovacsV17",
           "title": "First-Order Interpolation and Interpolating Proof Systems",
           "booktitle": "LPAR",
@@ -1984,6 +2066,38 @@
             {
               "#text": "Andrei Voronkov",
               "@pid": "v/AndreiVoronkov"
+            }
+          ]
+        }
+      },
+      {
+        "inproceedings": {
+          "@key": "conf/lpar/NiessenCSHK26",
+          "title": "Reasoning About Hyperproperties with Automated Theorem Provers",
+          "booktitle": "LPAR",
+          "year": "2026",
+          "pages": "187-199",
+          "ee": "https://doi.org/10.29007/9LFJ",
+          "author": [
+            {
+              "#text": "Tobias Nießen",
+              "@pid": "297/5145"
+            },
+            {
+              "#text": "Ana Oliveira da Costa",
+              "@pid": "212/3834"
+            },
+            {
+              "#text": "Johannes Schoisswohl",
+              "@pid": "270/6026"
+            },
+            {
+              "#text": "Thomas A. Henzinger",
+              "@pid": "h/ThomasAHenzinger"
+            },
+            {
+              "#text": "Laura Kovács",
+              "@pid": "k/LauraKovacs"
             }
           ]
         }
@@ -2040,6 +2154,62 @@
             {
               "#text": "Konstantin Korovin",
               "@pid": "k/KonstantinKorovin"
+            }
+          ]
+        }
+      },
+      {
+        "inproceedings": {
+          "@key": "conf/lpar/SchoisswohlKKV26",
+          "title": "Enhancing Superposition Reasoning in Linear Real Arithmetic through Selection and Simplification",
+          "booktitle": "LPAR",
+          "year": "2026",
+          "pages": "167-186",
+          "ee": "https://doi.org/10.29007/9SFW",
+          "author": [
+            {
+              "#text": "Johannes Schoisswohl",
+              "@pid": "270/6026"
+            },
+            {
+              "#text": "Laura Kovács",
+              "@pid": "k/LauraKovacs"
+            },
+            {
+              "#text": "Konstantin Korovin",
+              "@pid": "k/KonstantinKorovin"
+            },
+            {
+              "#text": "Andrei Voronkov",
+              "@pid": "v/AndreiVoronkov"
+            }
+          ]
+        }
+      },
+      {
+        "inproceedings": {
+          "@key": "conf/lpar/SchreuderWKO26",
+          "title": "Polynomial Invariants for Probabilistic Transition Systems with Unbounded Support",
+          "booktitle": "LPAR",
+          "year": "2026",
+          "pages": "485-503",
+          "ee": "https://doi.org/10.29007/7HMX",
+          "author": [
+            {
+              "#text": "Anne Schreuder",
+              "@pid": "251/9098"
+            },
+            {
+              "#text": "Lorenz Winkler",
+              "@pid": "405/8883"
+            },
+            {
+              "#text": "Laura Kovács",
+              "@pid": "k/LauraKovacs"
+            },
+            {
+              "#text": "C.-H. Luke Ong",
+              "@pid": "o/CHLukeOng"
             }
           ]
         }

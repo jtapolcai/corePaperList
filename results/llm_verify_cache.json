@@ -46822,5 +46822,17 @@
     "confidence": "high",
     "reason": "The title has no short/poster/demo/abstract markers and the paper spans 18 pages (pages 38-56), well above the threshold for short or poster submissions, so it is consistent with a full paper.",
     "rank": "no_rank"
+  },
+  "conf/vtc/SzaboFST26": {
+    "flagged": false,
+    "confidence": "low",
+    "reason": "LLM error: 'ThinkingBlock' object has no attribute 'text'",
+    "rank": "C"
+  },
+  "conf/cscn/AqoulahGFS26": {
+    "flagged": false,
+    "confidence": "low",
+    "reason": "LLM error: 'ThinkingBlock' object has no attribute 'text'",
+    "rank": "no_rank"
   }
 }
