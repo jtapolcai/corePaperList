@@ -4,6 +4,34 @@
     "r": [
       {
         "inproceedings": {
+          "@key": "conf/atva/GyorgyiLSS26",
+          "title": "SyOpt: Constrained Genetic Algorithm for Near-Optimal Resilient Routing Synthesis",
+          "booktitle": "ATVA",
+          "year": "2027",
+          "pages": "146-166",
+          "ee": "https://doi.org/10.1007/978-3-032-45597-0_8",
+          "author": [
+            {
+              "#text": "Csaba Györgyi",
+              "@pid": "298/3266"
+            },
+            {
+              "#text": "Kim G. Larsen",
+              "@pid": "l/KimGuldstrandLarsen"
+            },
+            {
+              "#text": "Stefan Schmid",
+              "@pid": "58/3289-1"
+            },
+            {
+              "#text": "Jirí Srba",
+              "@pid": "s/JiriSrba"
+            }
+          ]
+        }
+      },
+      {
+        "inproceedings": {
           "@key": "conf/dsn/GyorgyiLSS24",
           "title": "SyRep: Efficient Synthesis and Repair of Fast Re-Route Forwarding Tables for Resilient Networks",
           "booktitle": "DSN",

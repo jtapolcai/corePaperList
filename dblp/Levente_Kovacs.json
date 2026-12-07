@@ -4481,6 +4481,30 @@
       },
       {
         "inproceedings": {
+          "@key": "conf/smc/KozmaRK26",
+          "title": "Energy-constrained Spiking Neural Networks for Neuromorphic Computing",
+          "booktitle": "SMC",
+          "year": "2026",
+          "pages": "2959-2964",
+          "ee": "https://doi.org/10.1109/SMC63593.2026.11788215",
+          "author": [
+            {
+              "#text": "Robert Kozma",
+              "@pid": "38/5037-1"
+            },
+            {
+              "#text": "Imre J. Rudas",
+              "@pid": "77/1960"
+            },
+            {
+              "#text": "Levente Kovács",
+              "@pid": "99/5576"
+            }
+          ]
+        }
+      },
+      {
+        "inproceedings": {
           "@key": "conf/smc/NaghilKKS24",
           "title": "A Self-Tuning Version for the Fuzzy-Possibilistic Product Partition c-Means Algorithm",
           "booktitle": "SMC",
@@ -4743,6 +4767,46 @@
             {
               "#text": "Levente Kovács",
               "@pid": "99/5576"
+            }
+          ]
+        }
+      },
+      {
+        "inproceedings": {
+          "@key": "conf/smc/SiketPARKCE26",
+          "title": "Nonlinear Model Predictive Control with Differentiable Cost and Dynamics for Artificial Pancreas Applications",
+          "booktitle": "SMC",
+          "year": "2026",
+          "pages": "1418-1423",
+          "ee": "https://doi.org/10.1109/SMC63593.2026.11788475",
+          "author": [
+            {
+              "#text": "Máté Siket",
+              "@pid": "234/0510"
+            },
+            {
+              "#text": "Gergely Posfai",
+              "@pid": "205/4693"
+            },
+            {
+              "#text": "Mohammad Ahmadasas",
+              "@pid": "394/1822"
+            },
+            {
+              "#text": "Mudassir M. Rashid",
+              "@pid": "134/7363"
+            },
+            {
+              "#text": "Levente Kovács",
+              "@pid": "99/5576"
+            },
+            {
+              "#text": "Ali Cinar",
+              "@pid": "90/2225"
+            },
+            {
+              "#text": "György Eigner",
+              "@pid": "147/1941"
             }
           ]
         }

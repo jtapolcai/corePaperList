@@ -46834,5 +46834,41 @@
     "confidence": "low",
     "reason": "LLM error: 'ThinkingBlock' object has no attribute 'text'",
     "rank": "no_rank"
+  },
+  "conf/emnlp/NagyF26": {
+    "flagged": false,
+    "confidence": "high",
+    "reason": "The title has no short/poster/demo/position markers and the 16-page length (pages 55252-55268) is consistent with a full EMNLP long paper, well above the short-paper threshold.",
+    "rank": "A*"
+  },
+  "conf/smc/HajduCK26": {
+    "flagged": false,
+    "confidence": "high",
+    "reason": "The title has no short-paper prefix or keywords, and at 7 pages (6014-6021) it exceeds the page-count range typical of short, poster, or demo papers, so it is consistent with a full paper.",
+    "rank": "B"
+  },
+  "conf/smc/SiketPARKCE26": {
+    "flagged": false,
+    "confidence": "low",
+    "reason": "LLM error: 'ThinkingBlock' object has no attribute 'text'",
+    "rank": "B"
+  },
+  "conf/smc/SzaszSDSE26": {
+    "flagged": false,
+    "confidence": "low",
+    "reason": "LLM error: 'ThinkingBlock' object has no attribute 'text'",
+    "rank": "B"
+  },
+  "conf/smc/KozmaRK26": {
+    "flagged": false,
+    "confidence": "low",
+    "reason": "LLM error: 'ThinkingBlock' object has no attribute 'text'",
+    "rank": "B"
+  },
+  "conf/smc/HajduCK26a": {
+    "flagged": false,
+    "confidence": "low",
+    "reason": "LLM error: 'ThinkingBlock' object has no attribute 'text'",
+    "rank": "C"
   }
 }
