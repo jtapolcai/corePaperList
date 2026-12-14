@@ -46870,5 +46870,35 @@
     "confidence": "low",
     "reason": "LLM error: 'ThinkingBlock' object has no attribute 'text'",
     "rank": "C"
+  },
+  "conf/fc/SookiTothSKNPB26": {
+    "flagged": false,
+    "confidence": "high",
+    "reason": "The title has no short-paper prefix or keyword, and at 16 pages (122-138) with an A-ranked FC (Financial Cryptography) main-track venue, it is consistent with a full research paper.",
+    "rank": "A"
+  },
+  "conf/fc/LadoczkiRT26": {
+    "flagged": false,
+    "confidence": "high",
+    "reason": "The title has no short-paper prefix or keyword, and at 16 pages (13-29) it is well above the page thresholds for short, poster, demo, or workshop papers, consistent with a full FC paper.",
+    "rank": "A"
+  },
+  "conf/iccci/DomonkosMKB26": {
+    "flagged": false,
+    "confidence": "high",
+    "reason": "The title has no short-paper prefix or keyword, and at 14 pages (pages 3-17) it is well above the length range typical of short, poster, or demo papers, so it is consistent with a full paper.",
+    "rank": "B"
+  },
+  "conf/emnlp/ZhuBNVN26": {
+    "flagged": false,
+    "confidence": "high",
+    "reason": "The title has no short/poster/demo/abstract markers, and the 17-page span (15319-15336) is well above the short-paper range, consistent with a full EMNLP Findings paper.",
+    "rank": "B"
+  },
+  "conf/eicc/ChabalSM26": {
+    "flagged": false,
+    "confidence": "high",
+    "reason": "The title has no short-paper prefix or keyword, and at 17 pages (pages 129-146) the paper is well above the length typical of short, poster, demo, or workshop submissions, so it is consistent with a full paper.",
+    "rank": "no_rank"
   }
 }
